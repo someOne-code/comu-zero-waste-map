@@ -1,0 +1,17 @@
+.nav-item .nav-link.active {
+    width: 209px;
+    height: 49px;
+    border-radius: 36px 36px 36px 30.5px;
+    background: linear-gradient(266deg, #AAD6AC 2.89%, #0FA958 96.58%);
+    color: white; 
+}
+
+.nav-item .nav-link.active i {
+    color: white; 
+}
+
+.position{
+    position: sticky;
+    left: 25%;
+
+  }

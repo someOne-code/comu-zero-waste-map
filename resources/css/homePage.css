@@ -1,0 +1,612 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Poppins;
+}
+header {
+  background-color: #0FA958;
+    padding: 1em 0;
+    z-index: 10;
+    position: absolute;
+    width: 100%;
+}
+
+#headerImg{
+    background-image: url(../img/homePage/green.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 71vh;
+    z-index: 1;
+}
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1em;
+}
+
+header .logo {
+    display: flex;
+    align-items: center;
+    width: 92px;
+    height: 92px;
+}
+
+header .logo img {
+    width: 92px;
+    height: 92px;
+    margin-right: 1em;
+}
+
+header h1 {
+    display: flex;
+    flex-direction: column;
+    text-align: start;
+    color:white;
+    font-size: 20px;
+}
+.header-name{
+    width: 180px;
+}
+
+header nav ul {
+    list-style: none;
+    display: flex;
+    gap: 3em;
+}
+
+header nav ul li a {
+    text-decoration: none;
+    color: #fff;
+    z-index: 11;
+}
+header nav ul li a:hover{
+    color: #ddd;
+    text-decoration: none;
+}
+
+.menu-toggle{
+    display: none;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+header .login-button a {
+    background-color: #4CAF50;
+    color: #fff;
+    padding: 0.5em 1em;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.hero {
+
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 75vh;
+    width: 100%;
+    color: #fff;
+    text-align: center;
+    padding: 4em 1em;
+    position: relative;
+
+}
+
+.hero .container {
+    max-width: 800px;
+    margin: 0 auto;
+    position: relative;
+    top:50%;
+    transform: translateY(-50%);
+   
+}
+
+.hero h2 {
+    font-size: 2em;
+    margin-bottom: 0.5em;
+}
+
+.hero p {
+    font-size: 1.2em;
+    margin-bottom: 1.5em;
+}
+
+.hero .cta-button {
+    background-color: #4CAF50;
+    color: #fff;
+    padding: 1em 2em;
+    text-decoration: none;
+    border-radius: 5px;
+} 
+
+
+
+.recycling-categories {
+    padding: 2em 1em;
+    text-align: center;
+    position: relative;
+    top: -60%;
+    z-index: 1;
+}
+
+.recycling-categories .container {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 2em;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.recycling-categories .category {
+    flex: 1 1 100px;
+    max-width: 150px;
+    text-align: center;
+}
+
+.recycling-categories .circle {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 1em;
+    position: relative;
+    top: -60%;
+}
+.recycling-categories .green {
+    background-color: #4CAF50;
+}
+
+.recycling-categories .white {
+    background-color: #fff;
+    border: 2px solid #4CAF50;
+}
+
+.recycling-categories .circle img {
+    width: 60px;
+    height: 60px;
+}
+
+
+.recycling-categories .category  p {
+    position: relative;
+    top: -35%;
+    color: #0FA958;
+font-family: Poppins;
+font-size: 17px;
+font-style: normal;
+font-weight: 500;
+line-height: normal;
+}
+
+.about-us {
+    padding: 2em 1em;
+}
+
+.about-us .container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.about-us .text {
+    flex: 1;
+    padding-right: 2em;
+}
+
+.about-us .text h3 {
+    color: #4CAF50;
+    font-weight: 600;
+    margin-bottom: 0.5em;
+}
+
+.about-us .text h2 {
+    color: #000;
+    font-weight: 700;
+    margin-bottom: 1em;
+}
+
+.about-us .text p {
+    color: #555;
+    line-height: 1.6;
+}
+
+.about-us .image {
+    flex: 1;
+}
+
+.about-us .image img {
+    height: 380px;
+    width: 380px;
+    border-radius: 10px;
+    margin-left: 100px;
+}
+
+.join-us {
+    padding: 2em 1em;
+    background-image: url(img/homePage/join\ us.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 380px;
+}
+
+.join-us .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+height: 45vh;
+}
+.text-container{
+    margin-left: 700px;
+}
+.join-us h2 {
+    margin-bottom: 1em;
+    font-size: 1.8em;
+    font-weight: 600;
+}
+
+.join-us .btn {
+    font-size: 1.2em;
+    padding: 0.5em 1.5em;
+}
+@media (max-width: 768px) {
+    header .container {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    header nav ul {
+        flex-direction: column;
+        gap: 0.5em;
+    }
+
+    .hero h2 {
+        font-size: 1.5em;
+    }
+
+    .hero p {
+        font-size: 1em;
+    }
+
+    .recycling-categories .container {
+        flex-direction: row; 
+        flex-wrap: wrap; 
+        justify-content: center; 
+    }
+  
+    .recycling-categories .category {
+        max-width: 100px; 
+        margin: 10px; 
+    }
+}
+
+
+
+@media (max-width: 1100px) {
+    .menu-list {
+        display: none;
+        flex-direction: column;
+        position: fixed;
+        top: 22%;
+        left: 10%;
+        transform: translate(-50%, -50%);
+        background: rgb(2, 0, 36);
+        width: 80%;
+        padding: 15px 15px;
+        text-align: center;
+        border-radius: 10px;
+        z-index: 100;;
+    }
+  
+    .menu-list.active {
+        display: flex;
+    }
+  
+    .menu-toggle {
+        display: block;
+        position: fixed;
+        left: 90%;
+        top: 4%;
+        z-index: 101;
+    }
+}
+  
+  @media (max-width: 768px) { 
+    .menu-list {
+      flex-direction: column; 
+      position: fixed;
+    }
+  
+    .menu-list li {
+      margin-right: 0;
+      margin-bottom: 10px;
+    }
+    .menu-toggle{
+    position: fixed;
+    left: 90%;
+    top: 4%;
+    
+    }
+    .menu-list{
+        background: rgb(2,0,36);
+        left: 50%;
+        width: 100%;
+        top: 20%;
+        padding: 15px 15px;
+        text-align: center;
+        border-radius: 10px;
+    }
+      
+  .about-us .image img{
+    margin-left: 0;
+  }
+  .about-us .container{
+    flex-direction: column;
+  }
+  .about-us .container img{
+    margin-top: 15px;
+  }
+}
+
+
+.join-us {
+    padding: 2em 1em;
+    background-image: url("../img/homePage/join us.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 380px;
+}
+.join-us .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+height: 45vh;
+}
+.join-us .btn {
+    font-size: 1.2em;
+    padding: 0.5em 1.5em;
+}
+.text-container{
+    margin-left: 700px;
+}
+.join-us h2 {
+    margin-bottom: 1em;
+    font-size: 1.8em;
+    font-weight: 600;
+}
+.btn-success {
+    background-color: #28a745;
+    border-color: #28a745;
+    font-size: 16px;  
+}
+
+.recycling-categories {
+    padding: 2em 1em;
+    text-align: center;
+    position: relative;
+    top: -60px;
+}
+
+.recycling-categories .container {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 2em;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.recycling-categories .category {
+    flex: 1 1 100px;
+    max-width: 150px;
+    text-align: center;
+}
+
+.recycling-categories .circle {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 1em;
+    position: relative;
+    top: -60px;
+}
+
+.recycling-categories .green {
+    background-color: #4CAF50;
+}
+
+.recycling-categories .white {
+    background-color: #fff;
+    border: 2px solid #4CAF50;
+}
+
+.recycling-categories .circle img {
+    width: 60px;
+    height: 60px;
+}
+
+.recycling-categories .category p {
+    font-size: 1.2em;
+    color: #4CAF50;
+}
+
+.about-us {
+    padding: 2em 1em;
+
+}
+
+.about-us h3 {
+    color: #4CAF50;
+    font-weight: 600;
+    margin-bottom: 0.5em;
+}
+
+.about-us h2 {
+    color: #000;
+    font-weight: 700;
+    margin-bottom: 1em;
+}
+
+.about-us p {
+    color: #555;
+    line-height: 1.6;
+}
+
+.text-container{
+    margin-left: 700px;
+}
+.join-us h2 {
+    margin-bottom: 1em;
+    font-size: 1.8em;
+    font-weight: 600;
+}
+
+.join-us .btn {
+    font-size: 1.2em;
+    padding: 0.5em 1.5em;
+}
+.recycling-map {
+    background-color: #f5f5f5;
+}
+
+.recycling-map h2 {
+    color: #4CAF50;
+    font-weight: 600;
+}
+
+.recycling-map p.lead {
+    color: #777;
+    font-weight: 400;
+}
+
+.recycling-map .map-container {
+    max-width: 100%;
+    overflow: hidden;
+
+}
+
+.recycling-map p {
+    color: #555;
+    font-weight: 400;
+}
+
+.recycling-map .campus-recycling {
+    color: #555;
+    font-weight: 400;
+    width: 70%; 
+    margin: 0 auto; 
+    text-align: center; 
+}
+
+.recycling-map .btn {
+    font-size: 1.2em;
+    padding: 0.5em 1.5em;
+}
+
+.contact{
+    height: 577px;
+    background-color: #EBEBEB;
+    
+}
+.contact h5 {
+color: #0FA958;
+font-family: Poppins;
+font-size: 24px;
+font-style: normal;
+font-weight: 600;
+line-height: normal; 
+}
+
+.contact h4{
+color: #000;
+font-family: Poppins;
+font-size: 24px;
+font-style: normal;
+font-weight: 500;
+width: 172px;
+line-height: normal;
+}
+
+.contact h3 {
+    color: #000;
+    font-family: Poppins;
+    font-size: 35px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+}
+
+.form{
+    width: 436px;
+    height: 490px;
+}
+.form-container {
+    width: 100%;
+}
+
+input[type="text"],
+input[type="email"],
+button[type="submit"] {
+height: 60px;  
+}
+
+.form-control {
+    margin-bottom: 15px; 
+    border-radius: 5px; 
+}
+
+.custom-form {
+    width: 436px;
+    height: 490px;
+    flex-shrink: 0;
+    border-radius: 4px;
+    background: #F6F6F6;
+}
+
+.btn-success {
+    background-color: #28a745;
+    border-color: #28a745;
+    font-size: 16px; 
+}
+
+
+@media (max-width: 768px) {
+    .footer .col-md-4 {
+        text-align: center;
+        margin-bottom: 20px;
+    }
+}
+.footer .footer-logo {
+    width: 92px;
+    height: auto;
+}
+
+.footer .social-icons a {
+    font-size: 24px;
+    color: white;
+    padding: 5px;
+}
+
+.footer .social-icons a:hover {
+    color: #ddd;
+}
+.border-left-custom {
+    border-left: 1px solid white;
+    padding-left: 20px;
+}

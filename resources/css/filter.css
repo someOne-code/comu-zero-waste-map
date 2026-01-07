@@ -1,0 +1,78 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Poppins;
+    font-size: 0.875rem;
+}
+.nav-item .nav-link.active {
+    width: 209px;
+    height: 49px;
+    border-radius: 36px 36px 36px 30.5px;
+    background: linear-gradient(266deg, #AAD6AC 2.89%, #0FA958 96.58%);
+    color: white;
+}
+
+.nav-item .nav-link.active i {
+    color: white; }
+
+  .position{
+    position: sticky;
+    left: 20%;
+
+  }
+
+select{
+    border: none;
+}
+
+.width-614{
+    width: 614px;
+}
+.map-container {
+  margin-top: 20px;
+}
+#map {
+  height: 100vh; 
+  width: 100%;
+}
+.filtername a{
+    text-decoration: none;
+}
+.filtername a  p{
+    color: black;
+}
+.colorYellow {
+    color: rgb(223, 223, 61);
+    font-weight: bold;
+}
+
+.colorGreen {
+    color: green;
+    font-weight: bold;
+}
+
+.colorRed {
+    color: red;
+    font-weight: bold;
+}
+
+.colorBlue {
+    color: blue;
+    font-weight: bold;
+}
+.colorBrown{
+    color: brown;
+    font-weight: bold;
+}
+.colorBlack{
+    color: black;
+    font-weight: bold;
+}
+.colorGray{
+    color: gray;
+    font-weight: bold;
+}

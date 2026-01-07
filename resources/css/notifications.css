@@ -1,0 +1,59 @@
+.container {
+    margin-left: auto;
+    margin-right: auto;
+    padding: 20px;
+}
+
+
+#sidebarMenu {
+    height: 100vh;
+}
+
+.main-content {
+    margin-left: 350px;
+
+}
+.main-content a{
+    text-decoration: none;
+}
+.main-content a .fa-arrow-left {
+    margin-top: 0;
+    padding-top: 0;
+}
+
+
+
+.list-group-item {
+    margin-bottom: 10px;
+}
+
+.edit-btn, .delete-btn {
+    margin-right: 5px;
+}
+.nav-item .nav-link.active {
+    width: 209px;
+    height: 49px;
+    border-radius: 36px 36px 36px 30.5px;
+    background: linear-gradient(266deg, #AAD6AC 2.89%, #0FA958 96.58%);
+    color: white;
+}
+
+.nav-item .nav-link.active i {
+    color: white;
+}
+#notificationBox .list-group {
+    max-height: 300px!important;
+    overflow-y: scroll;
+    max-width: 300px;
+}
+#notificationBox .list-group-item {
+    height: 240px;
+      overflow: scroll;
+}
+#notificationBox p {
+    max-width: 259px;
+    height: 150px;
+    word-break: break-all; /* Ensures that long words are broken and wrap to the next line */
+    white-space: normal; /* Normal white-space handling to ensure wrapping */
+    overflow-wrap: break-word;
+}

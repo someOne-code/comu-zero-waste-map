@@ -1,0 +1,90 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.875rem;
+}
+.h2{
+    color: #111;
+font-family: Poppins;
+font-size: 20px;
+font-style: normal;
+font-weight: 600;
+line-height: normal;
+}
+.nav-item .nav-link.active {
+    width: 209px;
+    height: 49px;
+    border-radius: 36px 36px 36px 30.5px;
+    background: linear-gradient(266deg, #AAD6AC 2.89%, #0FA958 96.58%);
+    color: white; 
+}
+
+.nav-item .nav-link.active i {
+    color: white; 
+}
+.map-container {
+    margin-top: 20px;
+}
+
+#map {
+    height: 60vh; 
+    width: 100%;
+}
+.filter-buttons .btn-filter{
+    background-color: #FAFAFA;
+    border: 1px solid #ccc;
+    color: #000;
+}
+.filter-buttons{
+    text-align: start;
+}
+
+.filter-buttons, .waste-bin-buttons {
+    margin-bottom: 15px;
+}
+
+.filter-buttons .btn-filter, .waste-bin-buttons .btn-bin, .waste-bin-buttons .btn-loc {
+    width: 310x;
+}
+
+.btn-bin.active {
+    background-color: #FAFAFA;
+    border: 1px solid #ccc;
+    color: #000;
+}
+
+.header-fixed {
+    position: fixed;
+    width: 100%;
+    z-index: 1000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.settings-icon {
+    display: none;
+}
+
+.settings-icon.active {
+    display: block;
+}
+.fa-2xl {
+    font-size: 4em;
+    line-height: .03125em;
+    vertical-align: -.1875em;
+}
+
+.btn-loc.active {
+    
+    border: 3px solid #4f43d5;
+    color: white;
+    font-weight: bold;
+    box-shadow: 0 0 10px rgba(29, 37, 206, 0.2);
+}

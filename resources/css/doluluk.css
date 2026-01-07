@@ -1,0 +1,71 @@
+.doluluk-container {
+  text-align: center;
+  margin-top: 50px;
+}
+.cancel-btn{
+    background-color: #c34a4f;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    margin-top: 20px;
+}
+.secenekler{
+    display: flex;
+    align-items: flex-end;
+    flex-direction: row-reverse;
+    gap: 12px;
+}
+.secenekler * {
+    margin-left: 1px;
+    margin-right: 1px;
+}
+.doluluk-options {
+    align-items: flex-end;
+    flex-direction: row-reverse;
+    background-size: cover;
+    background: #8080808c;
+  display: flex;
+    margin: auto;
+    border: 1px solid black;
+    border-radius: 22px;
+    padding: 28px 0 0 0;
+}
+.doluluk-options label {
+  display: block;
+  width: 74px;
+  padding: 15px;
+  margin: 5px 0;
+  cursor: pointer;
+  font-weight: bold;
+  color: white;
+  text-align: center;
+}
+.doluluk-options input {
+  display: none;
+}
+@media only screen and (min-width: 772px) {
+    .formBox{
+        flex-direction: column;
+        align-content: center;
+    }
+}
+.doluluk-options input:checked + label {
+  border: 3px solid #4a78c3;
+}
+.option-25 { background-color: #8BC34A; height: 8rem }
+.option-50 { background-color: #FF9800; height: 6rem }
+.option-75 { background-color: #FF5722; height: 4rem}
+.option-100 { background-color: #B71C1C;height: 2rem; padding: 2px 0px !important;}
+.submit-btn {
+  background-color: #4a78c3;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+  margin-top: 20px;
+}
